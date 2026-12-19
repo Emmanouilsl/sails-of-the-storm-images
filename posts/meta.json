@@ -1,0 +1,269 @@
+[
+ {
+  "c": "c009_bellaboom",
+  "title": "Bellaboom: Βάρβαρος (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Βάρβαρος",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-bellaboom",
+  "name": "Bellaboom",
+  "kind": "Βάρβαρος",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c010_paromian",
+  "title": "Παρομίαν: Νεκρομάντης (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Νεκρομάντης",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-paromian",
+  "name": "Παρομίαν",
+  "kind": "Νεκρομάντης",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c012_gloplin",
+  "title": "Gloplin: Έμπορος (καπετάνιος)",
+  "labels": [
+   "Καπετάνιοι",
+   "Έμπορος",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-gloplin",
+  "name": "Gloplin",
+  "kind": "Έμπορος",
+  "hero": false,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c013_vabara",
+  "title": "Vabara: Βαμπίρ (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Βαμπίρ",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-vabara",
+  "name": "Vabara",
+  "kind": "Βαμπίρ",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c014_xaris",
+  "title": "Χάρης: Ιππότης (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Ιππότης",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-xaris",
+  "name": "Χάρης",
+  "kind": "Ιππότης",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c015_zibka",
+  "title": "Zibka: Βάρβαρος (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Βάρβαρος",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-zibka",
+  "name": "Zibka",
+  "kind": "Βάρβαρος",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c016_rellea",
+  "title": "Rellea: Σειρήνα (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Σειρήνα",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-rellea",
+  "name": "Rellea",
+  "kind": "Σειρήνα",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c017_varlo",
+  "title": "Varlo: Δρυίδης (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Δρυίδης",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-varlo",
+  "name": "Varlo",
+  "kind": "Δρυίδης",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c018_olmos",
+  "title": "Olmos: Ιερέας (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Ιερέας",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-olmos",
+  "name": "Olmos",
+  "kind": "Ιερέας",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c019_vesper",
+  "title": "Vesper: Κλέφτης (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Κλέφτης",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-vesper",
+  "name": "Vesper",
+  "kind": "Κλέφτης",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c020_feranos",
+  "title": "Φεράνος: Σαμάνος (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Σαμάνος",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-feranos",
+  "name": "Φεράνος",
+  "kind": "Σαμάνος",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c021_miralith",
+  "title": "Μιράλιθ: Ξωτικό (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Ξωτικό",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-miralith",
+  "name": "Μιράλιθ",
+  "kind": "Ξωτικό",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c022_dalia",
+  "title": "Dalia: Μοναχός (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Μοναχός",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-dalia",
+  "name": "Dalia",
+  "kind": "Μοναχός",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c023_gkarbos",
+  "title": "Γκάρβος: Ορκ (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Ορκ",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-gkarbos",
+  "name": "Γκάρβος",
+  "kind": "Ορκ",
+  "hero": true,
+  "missing": [
+   "grey",
+   "green",
+   "blue",
+   "purple",
+   "orange",
+   "gold",
+   "limited",
+   "round"
+  ],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c024_chima",
+  "title": "Chima: Ιερέας (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Ιερέας",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-chima",
+  "name": "Chima",
+  "kind": "Ιερέας",
+  "hero": true,
+  "missing": [],
+  "chapters": 3,
+  "cards": 6
+ },
+ {
+  "c": "c025_thalvor",
+  "title": "Θάλβορ: Μάγος (ήρωας)",
+  "labels": [
+   "Ήρωες",
+   "Μάγος",
+   "Χαρακτήρες"
+  ],
+  "slug": "xaraktiras-thalvor",
+  "name": "Θάλβορ",
+  "kind": "Μάγος",
+  "hero": true,
+  "missing": [
+   "limited"
+  ],
+  "chapters": 3,
+  "cards": 6
+ }
+]
